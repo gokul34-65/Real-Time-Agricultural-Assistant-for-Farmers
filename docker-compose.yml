@@ -34,7 +34,7 @@ services:
     environment:
       - SEARXNG_URL=http://searxng:8080/search
       - OLLAMA_URL=http://host.docker.internal:11434
-      - OLLAMA_MODEL=gemma3:4b
+      - OLLAMA_MODEL=gemma3:1b
     depends_on:
       - searxng
     networks:
